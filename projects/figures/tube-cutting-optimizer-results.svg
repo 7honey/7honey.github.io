@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="345" viewBox="0 0 1120 345" role="img" aria-labelledby="title desc">
+<title id="title">Cut plan for three stock bars</title>
+<desc id="desc">The middle bar carries 40 units from batch one into batch two.</desc>
+<rect width="1120" height="345" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="18" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">a</text>
+<text x="50" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Reuse threshold and stock demand</text>
+<text x="689" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">b</text>
+<text x="721" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Bar 2 after the first batch</text>
+<path d="M111,262L603,262" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M111,262L111,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="111" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0</text>
+<path d="M209.4,262L209.4,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="209.4" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">20</text>
+<path d="M307.8,262L307.8,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="307.8" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">40</text>
+<path d="M406.2,262L406.2,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="406.2" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">60</text>
+<path d="M504.6,262L504.6,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="504.6" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">80</text>
+<path d="M603,262L603,268" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="603" y="289" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">100</text>
+<path d="M111,84L111,262" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M105,245L111,245" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="99" y="251" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">3</text>
+<path d="M105,176L111,176" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="99" y="182" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">4</text>
+<path d="M105,107L111,107" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="99" y="113" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">5</text>
+<text x="44" y="176" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400" transform="rotate(-90 44 176)">New bars</text>
+<text x="357" y="322" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Minimum reusable length</text>
+<path d="M111,245L310.26,245L310.26,176L603,176" stroke="#83bffd" stroke-width="2.7" fill="none"/>
+<path d="M130,63L162,63" stroke="#83bffd" stroke-width="2.6" fill="none"/>
+<circle cx="146" cy="63" r="5.4" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<text x="172" y="69" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Overlap = 4</text>
+<circle cx="111" cy="245" r="5.6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="307.8" cy="245" r="5.6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="312.72" cy="176" r="5.6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="603" cy="176" r="5.6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<path d="M111,176L359.46,176L359.46,107L603,107" stroke="#f6ae7f" stroke-width="2.7" fill="none" stroke-dasharray="7 4"/>
+<path d="M358,63L390,63" stroke="#f6ae7f" stroke-width="2.6" fill="none" stroke-dasharray="6 4"/>
+<rect x="369.57" y="58.57" width="8.86" height="8.86" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<text x="400" y="69" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">No shared cuts</text>
+<rect x="106.41" y="171.41" width="9.18" height="9.18" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="352.41" y="171.41" width="9.18" height="9.18" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="357.33" y="102.41" width="9.18" height="9.18" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="598.41" y="102.41" width="9.18" height="9.18" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<path d="M307.8,245L307.8,261" stroke="#adbed0" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="891" y="94" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">100 − 60 = 40 units left</text>
+<rect x="709" y="114" width="218.4" height="34" fill="#203953" stroke="#83bffd" stroke-width="1.4"/>
+<rect x="927.4" y="114" width="145.6" height="34" fill="#183b3c" stroke="#6dcab8" stroke-width="1.4"/>
+<text x="817" y="138" text-anchor="middle" fill="#e5edf6" font-size="19" font-weight="400">60</text>
+<text x="1001" y="138" text-anchor="middle" fill="#e5edf6" font-size="19" font-weight="400">40</text>
+<text x="710" y="202" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Threshold 40</text>
+<path d="M850,196L895.7,196" stroke="#adbed0" stroke-width="1.5" fill="none"/>
+<path d="M902,196L893,199.96L893,192.04Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="923" y="202" text-anchor="start" fill="#6dcab8" font-size="20" font-weight="600">Reuse tail</text>
+<text x="710" y="266" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Threshold 41</text>
+<path d="M850,260L895.7,260" stroke="#adbed0" stroke-width="1.5" fill="none"/>
+<path d="M902,260L893,263.96L893,256.04Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="923" y="266" text-anchor="start" fill="#f6ae7f" font-size="20" font-weight="600">New bar</text>
+</g>
+</svg>

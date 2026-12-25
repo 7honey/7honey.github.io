@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="我是脉枫。我用 PyTorch 研究图像生成与模型隐私，也用 Python 做优化和工具验证。这里的九个项目都有独立示例和测试，图表使用合成数据。">
+  <title>研究与工程 · 脉枫</title>
+  <link rel="canonical" href="https://7honey.github.io/projects/">
+  <link rel="alternate" hreflang="zh-CN" href="https://7honey.github.io/projects/">
+  <link rel="alternate" hreflang="en" href="https://7honey.github.io/projects/en/">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="./projects.css">
+  <script defer src="./projects.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#index">跳到项目列表</a>
+<header>
+  <div class="wrap topbar">
+    <a class="signature" href="../index.html">7honey <span>脉枫</span></a>
+    <nav aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../about/index.html">关于</a>
+      <a href="https://github.com/7honey" target="_blank" rel="noopener noreferrer">GitHub<span class="external" aria-hidden="true">↗</span></a>
+      <a class="language" hreflang="en" lang="en" href="en/index.html">English</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="lead">
+    <div class="intro">
+      <h1>研究与工程</h1>
+      <p>我是脉枫。我用 PyTorch 研究图像生成与模型隐私，也用 Python 做优化和工具验证。这里的九个项目都有独立示例和测试，图表使用合成数据。</p>
+      <div class="jump">
+        <a href="#index">浏览项目 ↓</a>
+        <a href="#works">公开作品 ↓</a>
+      </div>
+    </div>
+    <figure class="experiment">
+      <figcaption><a href="#latent-flow-matching">潜空间流匹配</a> <output for="step" id="time">t = 0.58</output></figcaption>
+      <svg id="plot" hidden viewBox="0 -14 460 216" role="img" aria-label="同一组高斯起点沿两个条件速度场分别向左上和右下聚集">
+        <g class="axes"><path d="M17 94H443 M230 -6V194"/><path d="M154 91v6m152 0v-6M227 56h6m-6 76h6"/></g>
+        <g class="targets"><circle cx="154" cy="75" r="14"/><circle cx="306" cy="113" r="14"/></g>
+        <g id="dots"></g>
+      </svg>
+      <noscript><img src="./figures/latent-flow-matching-preview.svg" width="178" alt="两种条件下的采样轨迹"></noscript>
+      <div class="scrub" hidden>
+        <label for="step">积分步</label>
+        <input type="range" id="step" min="0" max="24" value="14" step="1" aria-describedby="flow-note">
+        <output id="iteration" for="step">14 / 24</output>
+      </div>
+      <p id="flow-note" hidden>拖动滑块，观察同一批起点如何走向两个目标分布。</p>
+    </figure>
+  </section>
+  <section id="index" class="catalog">
+    <div class="section-head">
+      <h2>项目索引 <span id="count" aria-live="polite">09</span></h2>
+      <div class="filters" role="group" aria-label="筛选项目" hidden>
+        <button type="button" data-group="all" aria-pressed="true">全部</button>
+<button type="button" data-group="ml" aria-pressed="false">生成与多模态</button>
+<button type="button" data-group="safety" aria-pressed="false">安全与隐私</button>
+<button type="button" data-group="systems" aria-pressed="false">工程与优化</button>
+      </div>
+    </div>
+    <article class="entry" id="agent-tool-audit" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/agent-tool-audit-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>智能体工具调用安全</strong><span class="synopsis">回放同一次调用的意图、审批和参数快照，定位审批撤销或归档目的地被改动的环节。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>审批还有效，为什么这次归档仍要复核？</h3>
+          <p>我把结构化意图、审批快照和拟执行的参数按请求编号对齐，逐项核对动作、资源和目的地。对每条记录保留所有差异，这样即使审批状态和参数同时出错，也能分清各自的原因。</p>
+          <figure>
+            <a href="./figures/agent-tool-audit-results.svg" class="zoom" data-title="智能体工具调用安全" aria-label="放大图表 · 智能体工具调用安全"><img src="./figures/agent-tool-audit-results.svg" alt="a 比较三条合成记录的审批与范围。b 在记录 2 上先恢复目的地，再添加未声明参数，复核原因随之改变。" loading="lazy"></a>
+            <figcaption>a 比较三条合成记录的审批与范围。b 在记录 2 上先恢复目的地，再添加未声明参数，复核原因随之改变。</figcaption>
+          </figure>
+          <p>第二条记录的请求编号和资源都没变，只有归档位置与审批不一致。恢复原目的地以后，记录通过核对。再加入一个未声明的参数，就会因参数范围发生改变而重新进入复核。</p>
+          <p class="scope"><b>适用范围</b>　这里检查的是离线快照的一致性。真实执行仍要重新确认审批状态和用户授权。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/agent-tool-audit/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/agent-tool-audit#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/agent-tool-audit" aria-label="智能体工具调用安全 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="multimodal-sentiment" data-topic="ml">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/multimodal-sentiment-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>多模态情感分析</strong><span class="synopsis">按词对齐文本、语音和视频，用片段遮挡与 Shapley 值解释各模态对预测的贡献。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>少听一个词，为什么情感得分有时反而更高？</h3>
+          <p>我先把三种模态对齐到同一条词序列，再分别隐藏某个词或一段连续语音。局部遮挡衡量这段输入改变了多少分数。将整条模态依次加入融合函数，并对六种加入顺序取平均，可以算出各模态的 Shapley 值。</p>
+          <figure>
+            <a href="./figures/multimodal-sentiment-results.svg" class="zoom" data-title="多模态情感分析" aria-label="放大图表 · 多模态情感分析"><img src="./figures/multimodal-sentiment-results.svg" alt="a 虚线标出未遮挡时的得分。b 同一行表示相同的语音缺口，方块表示负贡献。所有结果来自同一句合成输入。" loading="lazy"></a>
+            <figcaption>a 虚线标出未遮挡时的得分。b 同一行表示相同的语音缺口，方块表示负贡献。所有结果来自同一句合成输入。</figcaption>
+          </figure>
+          <p>在 “I really like this” 这句合成输入中，really 的语音线索高于其余两路均值，like 的语音线索则为负。各遮掉一个词，分数会向相反方向变化。</p>
+          <p class="scope"><b>适用范围</b>　示例从已经对齐的数值信号开始。真实音视频还要处理时间偏差、信号质量和特征尺度。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/multimodal-sentiment/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/multimodal-sentiment#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/multimodal-sentiment" aria-label="多模态情感分析 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="visual-redaction-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/visual-redaction-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>文档与图像脱敏评估</strong><span class="synopsis">固定处理区域，比较纯色遮挡和马赛克，考察整图 PSNR 对页边距与局部细节的敏感性。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>只扩大页边距，脱敏效果会变好吗？</h3>
+          <p>研究文档脱敏时，我把字体、上下文和处理区域分开控制。这里用一块不含文字的灰度条纹替代文档内容，固定原始像素和遮挡框，在不同大小的画布上分别做纯色填充和分块均值。</p>
+          <figure>
+            <a href="./figures/visual-redaction-eval-results.svg" class="zoom" data-title="文档与图像脱敏评估" aria-label="放大图表 · 文档与图像脱敏评估"><img src="./figures/visual-redaction-eval-results.svg" alt="a 合成画布扩大时，实线和虚线分别表示马赛克与纯色遮挡的 PSNR。b 同一个 8 × 6 区域的灰度极差与画布大小无关。" loading="lazy"></a>
+            <figcaption>a 合成画布扩大时，实线和虚线分别表示马赛克与纯色遮挡的 PSNR。b 同一个 8 × 6 区域的灰度极差与画布大小无关。</figcaption>
+          </figure>
+          <p>画布边长扩大四倍后，同样的总平方误差被分摊到十六倍的像素上，整图 PSNR 因此增加约 12 dB。处理框里的像素逐个都没有变。</p>
+          <p class="scope"><b>适用范围</b>　局部灰度极差只衡量对比度。评估内容是否仍然可读，还要设计单独的阅读任务。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/visual-redaction-eval/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/visual-redaction-eval#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/visual-redaction-eval" aria-label="文档与图像脱敏评估 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="latent-flow-matching" data-topic="ml">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/latent-flow-matching-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>潜空间流匹配</strong><span class="synopsis">拟合条件速度场，改变积分步数和采样种子，用质心、平均半径和象限覆盖比较样本分布。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>覆盖了所有象限，样本就足够分散吗？</h3>
+          <p>我用两个二维高斯分布演示条件流匹配。给定类别和时间，先根据起点、终点构造直线路径，拟合当前位置对应的速度，再用欧拉积分将同一批初始噪声送往不同目标。</p>
+          <figure>
+            <a href="./figures/latent-flow-matching-results.svg" class="zoom" data-title="潜空间流匹配" aria-label="放大图表 · 潜空间流匹配"><img src="./figures/latent-flow-matching-results.svg" alt="a–c 固定采样种子 7，比较左侧类别的 128 个合成样本。坐标以目标中心为原点，圆环半径 r 为样本到质心的平均距离。" loading="lazy"></a>
+            <figcaption>a–c 固定采样种子 7，比较左侧类别的 128 个合成样本。坐标以目标中心为原点，圆环半径 r 为样本到质心的平均距离。</figcaption>
+          </figure>
+          <p>固定采样种子，三张点云都占据四个象限，但橙色圆环的半径随时间网格改变。十字线以目标中心为原点，圆环以样本自己的质心为圆心。两个参照点分别反映位置偏差与样本离散程度。</p>
+          <p class="scope"><b>适用范围</b>　改变步数时也会在对应的时间网格上重拟合速度场。这组二维对照能检查采样几何，高维图像质量需要独立评估。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/latent-flow-matching/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/latent-flow-matching#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/latent-flow-matching" aria-label="潜空间流匹配 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="privacy-defense-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/privacy-defense-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>模型隐私防御评估</strong><span class="synopsis">逐样本比较防御前后的任务表现与匹配结果，找出整体命中率掩盖的变化。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>两次匹配率相同，命中的还是同一组样本吗？</h3>
+          <p>我把任务正确性与各评估方法的匹配结果分开计数。每种方法必须覆盖相同的样本集合，同一样本的分类结果只统计一次。这样就可以把任务准确率的变化和各方法的命中变化并排比较。</p>
+          <figure>
+            <a href="./figures/privacy-defense-eval-results.svg" class="zoom" data-title="模型隐私防御评估" aria-label="放大图表 · 模型隐私防御评估"><img src="./figures/privacy-defense-eval-results.svg" alt="a 空心圆和实心圆分别表示处理前后的比率。b 横轴左侧是失去的命中数，右侧是新增的命中数。三行共用四个合成样本。" loading="lazy"></a>
+            <figcaption>a 空心圆和实心圆分别表示处理前后的比率。b 横轴左侧是失去的命中数，右侧是新增的命中数。三行共用四个合成样本。</figcaption>
+          </figure>
+          <p>合成样例中，方法 B 失去一次命中，同时新增一次命中，匹配率保持不变。方法 A 有两个样本失去命中。两者改变状态的样本数一样，净变化却不同。</p>
+          <p class="scope"><b>适用范围</b>　示例只汇总已记录的二元结果。不同评估方法的命中率描述各自的观测，不能直接给出隐私保证。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/privacy-defense-eval/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/privacy-defense-eval#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/privacy-defense-eval" aria-label="模型隐私防御评估 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="tube-cutting-optimizer" data-topic="systems">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/tube-cutting-optimizer-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>异形管下料优化</strong><span class="synopsis">用动态规划和 CP-SAT 安排跨批次余料复用，依次优化用料、共切和换型。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>哪一段余料决定是否要用第四根新料？</h3>
+          <p>先枚举满足批次顺序的单根排样，再从中选出恰好覆盖每件工件一次的组合。动态规划用位掩码记录剩余需求，CP-SAT 则为每种排样引入布尔变量。每次固定一个最优目标，再继续优化下一项。</p>
+          <figure>
+            <a href="./figures/tube-cutting-optimizer-results.svg" class="zoom" data-title="异形管下料优化" aria-label="放大图表 · 异形管下料优化"><img src="./figures/tube-cutting-optimizer-results.svg" alt="a 对同一组六件合成订单逐一求解 0 至 100 的整数阈值。b 第二根余料长 40，刚好达到门槛时仍可复用。" loading="lazy"></a>
+            <figcaption>a 对同一组六件合成订单逐一求解 0 至 100 的整数阈值。b 第二根余料长 40，刚好达到门槛时仍可复用。</figcaption>
+          </figure>
+          <p>第二根原料在第一批结束时剩下 40 个长度单位。阈值为 40 时还能用于下一批，调到 41 后就要打开新料。关键是检查批次交接瞬间的余料，而非最终剩下的长度。</p>
+          <p class="scope"><b>适用范围</b>　两种求解器共用排样生成器。合成订单将共切简化为固定抵扣，端面几何、锯缝与加工公差需要另行建模。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/tube-cutting-optimizer/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/tube-cutting-optimizer#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/tube-cutting-optimizer" aria-label="异形管下料优化 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="audio-inference-checks" data-topic="systems">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/audio-inference-checks-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>音频推理环境部署</strong><span class="synopsis">用正负脉冲检验 WAV 读写，核对 CPU 和 CUDA 上的一维卷积结果。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>加载模型前，能先排除哪些音频链路问题？</h3>
+          <p>搭建音频处理环境时，我把读写、张量构造和设备计算拆开验证。示例在内存中写入单声道 WAV，检查采样率、帧数和有符号整数值，再用固定的三点滤波器核对不同后端。</p>
+          <figure>
+            <a href="./figures/audio-inference-checks-results.svg" class="zoom" data-title="音频推理环境部署" aria-label="放大图表 · 音频推理环境部署"><img src="./figures/audio-inference-checks-results.svg" alt="a 归一化后的合成 PCM 脉冲。b 无补边滤波后的响应。两图使用相同的幅度刻度，输出索引 0 对应输入索引 0 至 2。" loading="lazy"></a>
+            <figcaption>a 归一化后的合成 PCM 脉冲。b 无补边滤波后的响应。两图使用相同的幅度刻度，输出索引 0 对应输入索引 0 至 2。</figcaption>
+          </figure>
+          <p>八个输入采样点经过无补边的三点滤波，得到六个输出。保留序列长度、把输出平移一个采样点，数值检查仍能发现错位。</p>
+          <p class="scope"><b>适用范围</b>　小规模卷积可以定位基础读写与设备运算问题。完整模型的显存、吞吐量和编解码器兼容性仍需逐项验证。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/audio-inference-checks/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/audio-inference-checks#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/audio-inference-checks" aria-label="音频推理环境部署 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="model-inversion-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/model-inversion-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>模型反演基线复现</strong><span class="synopsis">核对预处理与样本编号，重算 Top-k，比较按样本和按类别平均的差异。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>同一份预测，为什么会算出两个 Top-1？</h3>
+          <p>复核基线时，我先检查两份文件声明的预处理和评估器是否一致，再用样本编号连接目标类别与已保存的预测。逐条核对完整排名后，才开始计算不同截断位置的命中率。</p>
+          <figure>
+            <a href="./figures/model-inversion-eval-results.svg" class="zoom" data-title="模型反演基线复现" aria-label="放大图表 · 模型反演基线复现"><img src="./figures/model-inversion-eval-results.svg" alt="a 比较四个合成样本在两种平均方式下的类别权重。b 圆点表示微平均，方块表示宏平均。k 为 3 时两者重合。" loading="lazy"></a>
+            <figcaption>a 比较四个合成样本在两种平均方式下的类别权重。b 圆点表示微平均，方块表示宏平均。k 为 3 时两者重合。</figcaption>
+          </figure>
+          <p>四条合成排名中，两次首位命中都来自同一类别。按样本平均，这一类占一半权重。按出现过的目标类别平均，它只占三分之一。</p>
+          <p class="scope"><b>适用范围</b>　协议标记能核对文件声明。要独立确认预处理是否按原设置执行，还需要当时的运行记录。这里仅评估合成排名。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/model-inversion-eval/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/model-inversion-eval#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/model-inversion-eval" aria-label="模型反演基线复现 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="distillation-resistance" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="./figures/distillation-resistance-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>大模型反蒸馏评估</strong><span class="synopsis">结合通道归因和局部消融，分别观察教师任务能力、学生分类表现和软标签拟合误差。</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>归因值相同的通道，对学生的影响也相同吗？</h3>
+          <p>我把大模型反蒸馏中的通道归因与局部编辑简化为一个二分类任务。教师包含两个线性通道和一个交互项，每次只移除其中一项。学生在相同训练点上从零开始学习编辑后的软标签。</p>
+          <figure>
+            <a href="./figures/distillation-resistance-results.svg" class="zoom" data-title="大模型反蒸馏评估" aria-label="放大图表 · 大模型反蒸馏评估"><img src="./figures/distillation-resistance-results.svg" alt="a–c 在同一组 36 个合成测试点上比较通道归因、任务准确率和学生概率误差。c 中的虚线给出未编辑条件下的误差。" loading="lazy"></a>
+            <figcaption>a–c 在同一组 36 个合成测试点上比较通道归因、任务准确率和学生概率误差。c 中的虚线给出未编辑条件下的误差。</figcaption>
+          </figure>
+          <p>移除第二个线性项和移除交互项，对教师 logit 的平均绝对影响相同，学生的准确率变化却不同。计算概率误差时始终参照未编辑教师，使各组结果可以直接比较。</p>
+          <p class="scope"><b>适用范围</b>　二维合成任务只演示如何控制变量和解释指标，不能外推到真实语言模型的反蒸馏能力。</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/distillation-resistance/README.md" target="_blank" rel="noopener noreferrer">方法图解<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/distillation-resistance#experiment" target="_blank" rel="noopener noreferrer">复现实验<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/distillation-resistance" aria-label="大模型反蒸馏评估 · GitHub" target="_blank" rel="noopener noreferrer">源码<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+  </section>
+  <section id="works">
+    <h2>公开作品</h2>
+    <div class="works-grid">
+      <article id="diffusion">
+        <h3>从噪声到蝴蝶</h3>
+        <p>跟着 Hugging Face 扩散模型课程，我用蝴蝶照片训练了两个无条件扩散模型。U-Net 在训练时预测加入照片的噪声，采样时则从纯噪声逐步还原翅膀纹理。</p>
+        <div class="sources"><a href="https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb" target="_blank" rel="noopener noreferrer">Notebook<span class="external" aria-hidden="true">↗</span></a> <a href="https://huggingface.co/ffiyy/sd-class-butterflies-32" target="_blank" rel="noopener noreferrer">32 × 32 权重<span class="external" aria-hidden="true">↗</span></a> <a href="https://huggingface.co/ffiyy/sd-class-butterflies-64" target="_blank" rel="noopener noreferrer">64 × 64 权重<span class="external" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="canvas">
+        <h3>在 Canvas 上画一棵立体的树</h3>
+        <p>树冠由 3,500 个粒子组成。每一帧，我把三维坐标投影到画布上，再按深度从远到近绘制。左右移动鼠标，能看到前后枝叶的遮挡关系随角度变化。</p>
+        <div class="sources"><a href="../Christmas_tree/Christmas_tree.html?view=project">打开粒子树 →</a> <a href="https://github.com/7honey/7honey.github.io/blob/main/Christmas_tree/Christmas_tree.html" target="_blank" rel="noopener noreferrer">查看源码<span class="external" aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+  </section>
+  <div class="tools" aria-label="技术栈">
+        <img alt="Python" height="29" src="./figures/python.svg">
+        <img alt="PyTorch" height="29" src="./figures/pytorch.svg">
+        <img alt="Hugging Face" height="29" src="./figures/huggingface.svg">
+        <img alt="NumPy" height="29" src="./figures/numpy.svg">
+        <img alt="Jupyter" height="29" src="./figures/jupyter.svg">
+        <img alt="JavaScript" height="29" src="./figures/javascript.svg">
+  </div>
+</main>
+<footer><div class="wrap"><a href="../index.html">← 返回博客</a><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="image-title">
+  <div><span id="image-title"></span><button type="button" id="close">关闭 ×</button></div>
+  <div class="wide"><img alt="" id="large"></div>
+</dialog>
+</body>
+</html>

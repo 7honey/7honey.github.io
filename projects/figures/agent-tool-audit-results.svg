@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">Approval checks by trace</title>
+<desc id="desc">A changed destination and a revoked approval trigger separate reviews.</desc>
+<rect width="1120" height="300" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="18" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">a</text>
+<text x="50" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Recorded traces</text>
+<text x="626" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">b</text>
+<text x="658" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Replaying trace 2</text>
+<text x="67" y="90" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">ID</text>
+<text x="210" y="90" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Scope</text>
+<text x="362" y="90" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Approval</text>
+<text x="523" y="90" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Decision</text>
+<path d="M32,104L579,104" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M32,262L579,262" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M644,104L1100,104" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M644,262L1100,262" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="648" y="90" text-anchor="start" fill="#adbed0" font-size="19" font-weight="400">Change</text>
+<text x="1096" y="90" text-anchor="end" fill="#adbed0" font-size="19" font-weight="400">Decision</text>
+<text x="67" y="141" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">1</text>
+<text x="210" y="141" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Match</text>
+<text x="362" y="141" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Active</text>
+<text x="523" y="141" text-anchor="middle" fill="#83bffd" font-size="20" font-weight="600">Allow</text>
+<text x="648" y="141" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Original call</text>
+<text x="1096" y="141" text-anchor="end" fill="#f6ae7f" font-size="20" font-weight="600">Review</text>
+<text x="67" y="191" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">2</text>
+<text x="210" y="191" text-anchor="middle" fill="#f6ae7f" font-size="20" font-weight="700">Mismatch</text>
+<text x="362" y="191" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Active</text>
+<text x="523" y="191" text-anchor="middle" fill="#f6ae7f" font-size="20" font-weight="600">Review</text>
+<text x="648" y="191" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Restore destination</text>
+<text x="1096" y="191" text-anchor="end" fill="#83bffd" font-size="20" font-weight="600">Allow</text>
+<text x="67" y="241" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">3</text>
+<text x="210" y="241" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Match</text>
+<text x="362" y="241" text-anchor="middle" fill="#f6ae7f" font-size="20" font-weight="700">Revoked</text>
+<text x="523" y="241" text-anchor="middle" fill="#f6ae7f" font-size="20" font-weight="600">Review</text>
+<text x="648" y="241" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Add unknown field</text>
+<text x="1096" y="241" text-anchor="end" fill="#f6ae7f" font-size="20" font-weight="600">Review</text>
+</g>
+</svg>

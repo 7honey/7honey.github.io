@@ -12,6 +12,18 @@ $(function () {
     };
     articleCardHover();
 
+    // Older generated pages still share the blog navigation.
+    for (const menu of document.querySelectorAll('.nav-menu, .mobile-menu-list')) {
+        if (menu.querySelector('a[href="/projects/"]')) continue;
+        const home = menu.querySelector('a[href="/"]');
+        if (!home) continue;
+        const item = home.closest('li').cloneNode(true);
+        const link = item.querySelector('a');
+        link.href = '/projects/';
+        link.innerHTML = '<i class="fas fa-project-diagram fa-fw" aria-hidden="true"></i> 项目';
+        home.closest('li').after(item);
+    }
+
     /*菜单切换*/
     $('.sidenav').sidenav();
 

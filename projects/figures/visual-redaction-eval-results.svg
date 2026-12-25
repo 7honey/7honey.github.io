@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="354" viewBox="0 0 1120 354" role="img" aria-labelledby="title desc">
+<title id="title">The same crop on a larger canvas</title>
+<desc id="desc">The masked region is identical at both sizes. Whole-image PSNR rises by 12.04 dB.</desc>
+<rect width="1120" height="354" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="18" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">a</text>
+<text x="50" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Whole-image similarity</text>
+<text x="611" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">b</text>
+<text x="643" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Local intensity range</text>
+<path d="M106,74L106,276" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M100,276L106,276" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="282" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">10</text>
+<path d="M100,235.75L106,235.75" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="241.75" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">15</text>
+<path d="M100,195.5L106,195.5" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="201.5" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">20</text>
+<path d="M100,155.25L106,155.25" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="161.25" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">25</text>
+<path d="M100,115L106,115" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="121" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">30</text>
+<path d="M100,74.75L106,74.75" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="94" y="80.75" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">35</text>
+<path d="M106,276L482,276" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M130,276L130,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="130" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">24</text>
+<path d="M239,276L239,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="239" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">48</text>
+<path d="M457,276L457,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="457" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">96</text>
+<text x="28" y="175" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400" transform="rotate(-90 28 175)">PSNR (dB)</text>
+<text x="294" y="334" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Canvas width (pixels)</text>
+<path d="M130,245.27L239,196.81L457,148.34" stroke="#f6ae7f" stroke-width="2.6" fill="none" stroke-dasharray="7 4"/>
+<rect x="125.08" y="240.35" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="234.08" y="191.89" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="452.08" y="143.42" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<path d="M130,192.12L239,143.65L457,95.19" stroke="#83bffd" stroke-width="2.6" fill="none"/>
+<circle cx="130" cy="192.12" r="6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="239" cy="143.65" r="6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="457" cy="95.19" r="6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<text x="146" y="124" text-anchor="start" fill="#83bffd" font-size="19" font-weight="400">Pixelation</text>
+<text x="301" y="219" text-anchor="start" fill="#f6ae7f" font-size="19" font-weight="400">Solid mask</text>
+<path d="M761,276L1055,276" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M761,276L761,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="761" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0</text>
+<path d="M834.5,276L834.5,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="834.5" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">50</text>
+<path d="M908,276L908,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="908" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">100</text>
+<path d="M981.5,276L981.5,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="981.5" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">150</text>
+<path d="M1055,276L1055,282" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="1055" y="303" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">200</text>
+<text x="908" y="334" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Gray levels</text>
+<text x="739" y="113" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Original</text>
+<path d="M761,107L1055,107" stroke="#adbed0" stroke-width="3" fill="none"/>
+<path d="M1055,99.7L1061.3,112.3L1048.7,112.3Z" stroke="#adbed0" stroke-width="1.6" fill="#adbed0"/>
+<text x="1069" y="114" text-anchor="start" fill="#adbed0" font-size="19" font-weight="400">200</text>
+<text x="739" y="177" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Solid mask</text>
+<path d="M761,171L761,171" stroke="#f6ae7f" stroke-width="3" fill="none"/>
+<rect x="755.83" y="165.83" width="10.33" height="10.33" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<text x="775" y="178" text-anchor="start" fill="#f6ae7f" font-size="19" font-weight="400">0</text>
+<text x="739" y="241" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Pixelation</text>
+<path d="M761,235L908,235" stroke="#83bffd" stroke-width="3" fill="none"/>
+<circle cx="908" cy="235" r="6.3" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<text x="922" y="242" text-anchor="start" fill="#83bffd" font-size="19" font-weight="400">100</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="head desc">
+<title id="head">大模型反蒸馏评估</title>
+<desc id="desc">Schematic based on the synthetic example in distillation-resistance.</desc>
+<rect width="196" height="102" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+<path d="M17 51L72 16" fill="none" stroke="#83bffd" stroke-width="2"/>
+<rect x="55" y="7" width="33" height="18" fill="#233e5b" stroke="#83bffd" stroke-width="1.6"/>
+<path d="M88 16L124 51" fill="none" stroke="#83bffd" stroke-width="2"/>
+<path d="M17 51L72 51" fill="none" stroke="#83bffd" stroke-width="2"/>
+<rect x="55" y="42" width="33" height="18" fill="#233e5b" stroke="#83bffd" stroke-width="1.6"/>
+<path d="M88 51L124 51" fill="none" stroke="#83bffd" stroke-width="2"/>
+<path d="M17 51L72 86" fill="none" stroke="#f6ae7f" stroke-width="2"/>
+<rect x="55" y="77" width="33" height="18" fill="#543628" stroke="#f6ae7f" stroke-width="1.6"/>
+<path d="M88 86L124 51" fill="none" stroke="#f6ae7f" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M130 51L178 51" fill="none" stroke="#adbed0" stroke-width="2"/>
+<circle cx="17.00" cy="51.00" r="6" fill="#e5edf6" opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="126.00" cy="51.00" r="9" fill="#0f1620" opacity="1" stroke="#e5edf6" stroke-width="2.4"/>
+<circle cx="178.00" cy="51.00" r="8" fill="#233e5b" opacity="1" stroke="#83bffd" stroke-width="2"/>
+<path d="M89 68L104 83" fill="none" stroke="#f6ae7f" stroke-width="2.8"/>
+<path d="M89 83L104 68" fill="none" stroke="#f6ae7f" stroke-width="2.8"/>
+</g>
+</svg>

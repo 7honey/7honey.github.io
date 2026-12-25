@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="32" viewBox="0 0 97 32" role="img" aria-label="PyTorch">
+<title>PyTorch</title>
+<rect x=".5" y=".5" width="96" height="31" rx="4" fill="#172231" stroke="#33485e"/>
+<g transform="translate(10 7) scale(.140625)"><path fill="#EE4C2C" d="M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z"/><circle fill="#EE4C2C" transform="rotate(-88.939 82.069 29.398) scale(.99997)" cx="82.1" cy="29.4" r="6.7"/></g>
+<text x="34" y="20.6" fill="#e0eaf6" font-size="13" font-family="Arial,Helvetica,sans-serif" font-weight="normal">PyTorch</text>
+</svg>

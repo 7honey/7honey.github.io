@@ -2,8 +2,16 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>滢滢宝宝圣诞快乐~</title>
     <style>
+        html, body {width:100%;height:100%}
+        #treeCanvas {width:100%;height:100%;touch-action:none}
+        #projectBack {position:fixed;top:16px;left:17px;z-index:30;color:#e2edfb;text-decoration:none;background:#0f1620d9;padding:8px 14px;border-radius:5px;font-size:14px}
+        body #explodeButton {left:auto;right:20px;top:auto;bottom:22px;transform:none}
+        body #explodeButton:hover {transform:scale(1.04)}
+        body #messageOverlay {font-size:clamp(22px,5vw,60px)}
+        body .text-overlay {bottom:24px}
         body {
             margin: 0;
             overflow: hidden;
@@ -99,6 +107,7 @@
 </head>
 <body>
 	
+    <a id="projectBack" href="../projects/#canvas" hidden>← 项目与作品</a>
     <div id="loading">load...</div>
     <div id="messageOverlay">Happy Christmas</div>
     <button id="explodeButton">Click here</button>
@@ -107,20 +116,28 @@
 
 <script>
     // ================= 配置区域 =================
-    // 请替换您的图片链接
+    // Keep the original dedication at its existing URL.
+    if (new URLSearchParams(location.search).get('view') === 'project') {
+        document.title = 'Canvas 粒子树 · 脉枫';
+        const back = document.getElementById('projectBack');
+        back.hidden = false;
+        document.getElementById('explodeButton').textContent = '展开粒子';
+        document.getElementById('treeCanvas').setAttribute('aria-label', '左右滑动旋转粒子树');
+        if (new URLSearchParams(location.search).get('lang') === 'en') {
+            back.href = '../projects/en/#canvas';
+            back.textContent = '← Projects';
+            document.title = 'Canvas particle tree · 7honey';
+            document.getElementById('explodeButton').textContent = 'Scatter particles';
+            document.getElementById('treeCanvas').setAttribute('aria-label', 'Drag horizontally to rotate the tree');
+        }
+        document.querySelector('.text-overlay').textContent = '';
+    }
+    // 使用博客公开配图，避免远程图片失效或跨域导致加载失败。
     const imgUrls = [
-        'https://photo.baidu.com/photo/web/home?_at_=1765096978340, 'https://picsum.photos/id/1016/200/200',
-        'https://picsum.photos/id/1018/200/200', 'https://picsum.photos/id/1020/200/200',
-        'https://picsum.photos/id/1024/200/200', 'https://picsum.photos/id/1025/200/200',
-        'https://picsum.photos/id/237/200/200',  'https://picsum.photos/id/1040/200/200' 
+        '../medias/banner/3.jpg', '../medias/banner/4.jpg', '../medias/banner/7.jpg',
+        '../medias/featureimages/5.jpg', '../medias/featureimages/8.jpg',
+        '../medias/featureimages/9.jpg', '../medias/cover.jpg', '../medias/avatar.jpg'
     ];
-	
-	<!-- const imgUrls = [ -->
-		<!-- './img/1.jpg', './img/2.jpg', -->
-		<!-- './img/3.jpg', './img/4.jpg', -->
-		<!-- './img/5.jpg', './img/6.jpg', -->
-		<!-- './img/7.jpg', './img/8.jpg'  -->
-	<!-- ]; -->
 
     // ================= 核心参数 =================
     const TREE_HEIGHT = 850;
@@ -162,46 +179,36 @@
 
     // ================= 基础工具函数 =================
 
-    // ... (resize, mousemove, preloadImages 保持不变)
     function resize() {
-        width = window.innerWidth;
-        height = window.innerHeight;
-        canvas.width = width;
-        canvas.height = height;
+        // Keep the perspective calculation in its original world units on small screens.
+        const scale = Math.min(1, innerWidth / 880, innerHeight / 1280);
+        width = innerWidth / scale;
+        height = innerHeight / scale;
+        const density = Math.min(devicePixelRatio || 1, 1.5);
+        canvas.width = Math.round(innerWidth * density);
+        canvas.height = Math.round(innerHeight * density);
+        ctx.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     }
     window.addEventListener('resize', resize);
     resize();
 
-    window.addEventListener('mousemove', (e) => {
-        mouseX = (e.clientX - width / 2) * 0.0006;
+    window.addEventListener('pointermove', (e) => {
+        mouseX = (e.clientX / innerWidth - 0.5) * 0.8;
     });
 
-	function preloadImages(urls, callback) {
-	        let loadedCounter = 0;
-	        if (urls.length === 0) { callback([]); return; }
-	        urls.forEach(url => {
-	            const img = new Image();
-	            // 【关键】：设置 crossOrigin
-	            img.crossOrigin = "anonymous"; 
-	            
-	            // 整合 onload 和 onerror 的计数逻辑
-	            const checkComplete = () => {
-	                loadedCounter++;
-					if (loadedCounter === urls.length) callback(loadedImages);
-	            };
+    function preloadImages(urls, callback) {
+        const jobs = urls.map(url => new Promise(resolve => {
+            const image = new Image();
+            image.onload = () => resolve(image);
+            image.onerror = () => resolve(null);
+            image.src = url;
+        }));
+        Promise.all(jobs).then(images => {
+            loadedImages = images.filter(Boolean);
+            callback(loadedImages);
+        });
+    }
 
-	            img.onload = checkComplete;
-	            // 增加 onerror 诊断
-				img.onerror = (e) => {
-					console.error('图片加载失败，可能是路径或CORS问题:', url, e);
-					checkComplete(); // 即使失败也完成计数，避免卡住
-				};
-
-	            img.src = url;
-	            loadedImages.push(img);
-	        });
-	    }
-	
 // ================= 新增：心形 3D 坐标计算函数 =================
 /**
  * 生成一个实心心形的 3D 坐标

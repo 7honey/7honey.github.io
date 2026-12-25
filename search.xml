@@ -160,4 +160,70 @@
     
   
   
+  <entry>
+    <title>智能体工具调用安全 · Agent tool safety</title>
+    <link href="/projects/#agent-tool-audit"/>
+    <url>/projects/#agent-tool-audit</url>
+    <content type="html"><![CDATA[回放同一次调用的意图、审批和参数快照，定位审批撤销或归档目的地被改动的环节。 审批还有效，为什么这次归档仍要复核？ I replay intent, approval and call records to locate a changed destination or a revoked approval. agent-tool-audit]]></content>
+  </entry>
+  <entry>
+    <title>多模态情感分析 · Multimodal sentiment analysis</title>
+    <link href="/projects/#multimodal-sentiment"/>
+    <url>/projects/#multimodal-sentiment</url>
+    <content type="html"><![CDATA[按词对齐文本、语音和视频，用片段遮挡与 Shapley 值解释各模态对预测的贡献。 少听一个词，为什么情感得分有时反而更高？ I align words, speech and visual cues, then combine segment occlusion with Shapley values to explain a prediction. multimodal-sentiment]]></content>
+  </entry>
+  <entry>
+    <title>文档与图像脱敏评估 · Visual redaction</title>
+    <link href="/projects/#visual-redaction-eval"/>
+    <url>/projects/#visual-redaction-eval</url>
+    <content type="html"><![CDATA[固定处理区域，比较纯色遮挡和马赛克，考察整图 PSNR 对页边距与局部细节的敏感性。 只扩大页边距，脱敏效果会变好吗？ I compare solid masking and pixelation, holding the crop fixed while measuring how page margins affect PSNR. visual-redaction-eval]]></content>
+  </entry>
+  <entry>
+    <title>潜空间流匹配 · Latent flow matching</title>
+    <link href="/projects/#latent-flow-matching"/>
+    <url>/projects/#latent-flow-matching</url>
+    <content type="html"><![CDATA[拟合条件速度场，改变积分步数和采样种子，用质心、平均半径和象限覆盖比较样本分布。 覆盖了所有象限，样本就足够分散吗？ I fit a conditional velocity field and compare sample location, spread and coverage across step counts and seeds. latent-flow-matching]]></content>
+  </entry>
+  <entry>
+    <title>模型隐私防御评估 · Privacy defense evaluation</title>
+    <link href="/projects/#privacy-defense-eval"/>
+    <url>/projects/#privacy-defense-eval</url>
+    <content type="html"><![CDATA[逐样本比较防御前后的任务表现与匹配结果，找出整体命中率掩盖的变化。 两次匹配率相同，命中的还是同一组样本吗？ I pair task and match outcomes before and after a defense to find changes that cancel in the aggregate. privacy-defense-eval]]></content>
+  </entry>
+  <entry>
+    <title>异形管下料优化 · Tube cutting optimization</title>
+    <link href="/projects/#tube-cutting-optimizer"/>
+    <url>/projects/#tube-cutting-optimizer</url>
+    <content type="html"><![CDATA[用动态规划和 CP-SAT 安排跨批次余料复用，依次优化用料、共切和换型。 哪一段余料决定是否要用第四根新料？ I use dynamic programming and CP-SAT to minimize new bars, maximize shared-cut savings and reduce changeovers in that order. tube-cutting-optimizer]]></content>
+  </entry>
+  <entry>
+    <title>音频推理环境部署 · Audio inference checks</title>
+    <link href="/projects/#audio-inference-checks"/>
+    <url>/projects/#audio-inference-checks</url>
+    <content type="html"><![CDATA[用正负脉冲检验 WAV 读写，核对 CPU 和 CUDA 上的一维卷积结果。 加载模型前，能先排除哪些音频链路问题？ I use signed impulses to check PCM conversion and compare a convolution across Python, PyTorch CPU and CUDA. audio-inference-checks]]></content>
+  </entry>
+  <entry>
+    <title>模型反演基线复现 · Model inversion evaluation</title>
+    <link href="/projects/#model-inversion-eval"/>
+    <url>/projects/#model-inversion-eval</url>
+    <content type="html"><![CDATA[核对预处理与样本编号，重算 Top-k，比较按样本和按类别平均的差异。 同一份预测，为什么会算出两个 Top-1？ I validate preprocessing tags, evaluator IDs and sample alignment before recomputing micro and macro Top-k accuracy. model-inversion-eval]]></content>
+  </entry>
+  <entry>
+    <title>大模型反蒸馏评估 · Distillation resistance</title>
+    <link href="/projects/#distillation-resistance"/>
+    <url>/projects/#distillation-resistance</url>
+    <content type="html"><![CDATA[结合通道归因和局部消融，分别观察教师任务能力、学生分类表现和软标签拟合误差。 归因值相同的通道，对学生的影响也相同吗？ I ablate one teacher channel at a time and compare teacher utility, student accuracy and soft-label fidelity. distillation-resistance]]></content>
+  </entry>
+  <entry>
+    <title>从噪声到蝴蝶 · Butterflies from noise</title>
+    <link href="/projects/#diffusion"/>
+    <url>/projects/#diffusion</url>
+    <content type="html"><![CDATA[扩散模型 DDPM Hugging Face PyTorch U-Net 训练 Notebook 蝴蝶 图像生成]]></content>
+  </entry>
+  <entry>
+    <title>Canvas 粒子树 · A 3D tree on a 2D canvas</title>
+    <link href="/projects/#canvas"/>
+    <url>/projects/#canvas</url>
+    <content type="html"><![CDATA[JavaScript 圣诞树 粒子 三维投影 创意编程 3D]]></content>
+  </entry>
 </search>

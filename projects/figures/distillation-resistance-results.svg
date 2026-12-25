@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="327" viewBox="0 0 1120 327" role="img" aria-labelledby="title desc">
+<title id="title">What changes after a channel ablation?</title>
+<desc id="desc">Removing y or the interaction changes logits equally on average but affects the student differently.</desc>
+<rect width="1120" height="327" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="18" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">a</text>
+<text x="50" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Channel contribution</text>
+<text x="398" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">b</text>
+<text x="430" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Task accuracy</text>
+<text x="788" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">c</text>
+<text x="820" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Student error</text>
+<path d="M165,247L349,247" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M165,247L165,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="165" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0</text>
+<path d="M222.5,247L222.5,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="222.5" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0.5</text>
+<path d="M280,247L280,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="280" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">1</text>
+<path d="M337.5,247L337.5,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="337.5" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">1.5</text>
+<path d="M440,247L728,247" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M440,247L440,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="440" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">60</text>
+<path d="M512,247L512,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="512" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">70</text>
+<path d="M584,247L584,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="584" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">80</text>
+<path d="M656,247L656,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="656" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">90</text>
+<path d="M728,247L728,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="728" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">100</text>
+<path d="M835,247L1063,247" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M835,247L835,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="835" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0.1</text>
+<path d="M898.5,247L898.5,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="898.5" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0.15</text>
+<path d="M962,247L962,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="962" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0.2</text>
+<path d="M1025.5,247L1025.5,253" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="1025.5" y="274" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0.25</text>
+<text x="245" y="305" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Mean |Δ logit|</text>
+<text x="585" y="305" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Accuracy (%)</text>
+<text x="949" y="305" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Probability MAE</text>
+<text x="20" y="72" text-anchor="start" fill="#adbed0" font-size="18" font-weight="400">Removed</text>
+<circle cx="451" cy="65" r="5.8" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<text x="469" y="72" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Teacher</text>
+<rect x="586.24" y="60.24" width="9.51" height="9.51" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<text x="609" y="72" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Student</text>
+<path d="M858.24,82L858.24,247" stroke="#adbed0" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<text x="866" y="72" text-anchor="start" fill="#adbed0" font-size="18" font-weight="400">Baseline</text>
+<text x="145" y="108" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">None</text>
+<path d="M165,102L165,102" stroke="#6dcab8" stroke-width="2.2" fill="none"/>
+<circle cx="165" cy="102" r="5.6" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<path d="M688,102L728,102" stroke="#adbed0" stroke-width="1.65" fill="none"/>
+<circle cx="728" cy="102" r="5.7" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<rect x="683.08" y="97.08" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<circle cx="858.24" cy="102" r="5.8" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<text x="145" y="148" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">x</text>
+<path d="M165,142L337.5,142" stroke="#6dcab8" stroke-width="2.2" fill="none"/>
+<circle cx="337.5" cy="142" r="5.6" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<path d="M508,142L508,142" stroke="#adbed0" stroke-width="1.65" fill="none"/>
+<circle cx="508" cy="142" r="9" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<rect x="503.9" y="137.9" width="8.2" height="8.2" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<circle cx="1033.53" cy="142" r="5.8" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<text x="145" y="188" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">y</text>
+<path d="M165,182L268.5,182" stroke="#6dcab8" stroke-width="2.2" fill="none"/>
+<circle cx="268.5" cy="182" r="5.6" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<path d="M588,182L628,182" stroke="#adbed0" stroke-width="1.65" fill="none"/>
+<circle cx="628" cy="182" r="5.7" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<rect x="583.08" y="177.08" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<circle cx="952.94" cy="182" r="5.8" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<text x="145" y="228" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Interaction</text>
+<path d="M165,222L268.5,222" stroke="#6dcab8" stroke-width="2.2" fill="none"/>
+<circle cx="268.5" cy="222" r="5.6" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<path d="M668,222L688,222" stroke="#adbed0" stroke-width="1.65" fill="none"/>
+<circle cx="688" cy="222" r="5.7" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<rect x="663.08" y="217.08" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<circle cx="843.07" cy="222" r="5.8" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+</g>
+</svg>

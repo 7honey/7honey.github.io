@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">Target ranks and top-k accuracy</title>
+<desc id="desc">The two Top-1 hits share one target, so averaging by class gives each of them less weight.</desc>
+<rect width="1120" height="350" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="18" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">a</text>
+<text x="50" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Class weights</text>
+<text x="579" y="34" text-anchor="start" fill="#e5edf6" font-size="25" font-weight="700">b</text>
+<text x="611" y="34" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="500">Top-k accuracy</text>
+<path d="M173,264L511,264" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M173,264L173,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="173" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">0</text>
+<path d="M257.5,264L257.5,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="257.5" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">25</text>
+<path d="M342,264L342,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="342" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">50</text>
+<path d="M426.5,264L426.5,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="426.5" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">75</text>
+<path d="M511,264L511,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="511" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">100</text>
+<text x="343" y="328" text-anchor="middle" fill="#e5edf6" font-size="19" font-weight="400">Share of total weight (%)</text>
+<rect x="76" y="62" width="18" height="14" fill="#eec077" stroke="none" stroke-width="1.4"/>
+<text x="103" y="76" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">amber</text>
+<rect x="235" y="62" width="18" height="14" fill="#83bffd" stroke="none" stroke-width="1.4"/>
+<text x="262" y="76" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">blue</text>
+<rect x="394" y="62" width="18" height="14" fill="#e89283" stroke="none" stroke-width="1.4"/>
+<text x="421" y="76" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">coral</text>
+<text x="150" y="132" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Micro</text>
+<rect x="173" y="104" width="169" height="42" fill="#eec077" stroke="#0f1620" stroke-width="1"/>
+<text x="257.5" y="132" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/2</text>
+<rect x="342" y="104" width="84.5" height="42" fill="#83bffd" stroke="#0f1620" stroke-width="1"/>
+<text x="384.25" y="132" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/4</text>
+<rect x="426.5" y="104" width="84.5" height="42" fill="#e89283" stroke="#0f1620" stroke-width="1"/>
+<text x="468.75" y="132" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/4</text>
+<text x="150" y="209" text-anchor="end" fill="#e5edf6" font-size="20" font-weight="400">Macro</text>
+<rect x="173" y="181" width="112.67" height="42" fill="#eec077" stroke="#0f1620" stroke-width="1"/>
+<text x="229.33" y="209" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/3</text>
+<rect x="285.67" y="181" width="112.67" height="42" fill="#83bffd" stroke="#0f1620" stroke-width="1"/>
+<text x="342" y="209" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/3</text>
+<rect x="398.33" y="181" width="112.67" height="42" fill="#e89283" stroke="#0f1620" stroke-width="1"/>
+<text x="454.67" y="209" text-anchor="middle" fill="#101823" font-size="19" font-weight="400">1/3</text>
+<path d="M679,264L1068,264" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M707,264L707,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="707" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">1</text>
+<path d="M873,264L873,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="873" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">2</text>
+<path d="M1039,264L1039,270" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="1039" y="291" text-anchor="middle" fill="#e5edf6" font-size="18" font-weight="400">3</text>
+<path d="M679,86L679,264" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M673,264L679,264" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="667" y="270" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">0</text>
+<path d="M673,221.5L679,221.5" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="667" y="227.5" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">25</text>
+<path d="M673,179L679,179" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="667" y="185" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">50</text>
+<path d="M673,136.5L679,136.5" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="667" y="142.5" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">75</text>
+<path d="M673,94L679,94" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="667" y="100" text-anchor="end" fill="#e5edf6" font-size="18" font-weight="400">100</text>
+<text x="872" y="328" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">Rank cutoff k</text>
+<text x="607" y="177" text-anchor="middle" fill="#e5edf6" font-size="19" font-weight="400" transform="rotate(-90 607 177)">Accuracy (%)</text>
+<path d="M718,64L750,64" stroke="#83bffd" stroke-width="2.6" fill="none"/>
+<circle cx="734" cy="64" r="5.4" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<text x="760" y="70" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Micro</text>
+<path d="M707,179L873,136.5L1039,94" stroke="#83bffd" stroke-width="2.6" fill="none"/>
+<circle cx="707" cy="179" r="6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="873" cy="136.5" r="6" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="1039" cy="94" r="8" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<path d="M883,64L915,64" stroke="#f6ae7f" stroke-width="2.6" fill="none" stroke-dasharray="6 4"/>
+<rect x="894.57" y="59.57" width="8.86" height="8.86" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<text x="925" y="70" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Macro</text>
+<path d="M707,207.33L873,150.67L1039,94" stroke="#f6ae7f" stroke-width="2.6" fill="none" stroke-dasharray="7 4"/>
+<rect x="702.08" y="202.41" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="868.08" y="145.75" width="9.84" height="9.84" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+<rect x="1035.72" y="90.72" width="6.56" height="6.56" fill="#0f1620" stroke="#f6ae7f" stroke-width="2.4"/>
+</g>
+</svg>

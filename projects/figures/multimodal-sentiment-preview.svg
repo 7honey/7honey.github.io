@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="head desc">
+<title id="head">多模态情感分析</title>
+<desc id="desc">Schematic based on the synthetic example in multimodal-sentiment.</desc>
+<rect width="196" height="102" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+<rect x="12" y="11" width="40" height="25" fill="#253443" stroke="none" stroke-width="1.6"/>
+<rect x="55" y="11" width="40" height="25" fill="#385979" stroke="none" stroke-width="1.6"/>
+<rect x="98" y="11" width="40" height="25" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="11" width="40" height="25" fill="#253443" stroke="none" stroke-width="1.6"/>
+<rect x="12" y="39" width="40" height="25" fill="#385979" stroke="none" stroke-width="1.6"/>
+<rect x="55" y="39" width="40" height="25" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+<rect x="98" y="39" width="40" height="25" fill="#e5a27c" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="39" width="40" height="25" fill="#385979" stroke="none" stroke-width="1.6"/>
+<rect x="12" y="67" width="40" height="25" fill="#1c2430" stroke="none" stroke-width="1.6"/>
+<rect x="55" y="67" width="40" height="25" fill="#5782a5" stroke="none" stroke-width="1.6"/>
+<rect x="98" y="67" width="40" height="25" fill="#5782a5" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="67" width="40" height="25" fill="#385979" stroke="none" stroke-width="1.6"/>
+<rect x="53" y="36.5" width="87" height="30" fill="none" stroke="#e5edf6" stroke-width="2.4" stroke-dasharray="6 4"/>
+</g>
+</svg>

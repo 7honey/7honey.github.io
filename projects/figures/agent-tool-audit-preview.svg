@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="head desc">
+<title id="head">智能体工具调用安全</title>
+<desc id="desc">Schematic based on the synthetic example in agent-tool-audit.</desc>
+<rect width="196" height="102" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+<path d="M26 51L50 51" fill="none" stroke="#adbed0" stroke-width="2.2"/>
+<path d="M50 18L50 84" fill="none" stroke="#adbed0" stroke-width="2.2"/>
+<circle cx="20.00" cy="51.00" r="7" fill="#e5edf6" opacity="1" stroke="none" stroke-width="1.5"/>
+<path d="M50 18L72 18" fill="none" stroke="#adbed0" stroke-width="2.2"/>
+<rect x="72" y="8" width="69" height="20" fill="#233e5b" stroke="#83bffd" stroke-width="1.7"/>
+<path d="M141 18L165 18" fill="none" stroke="#83bffd" stroke-width="2.1"/>
+<path d="M50 51L72 51" fill="none" stroke="#adbed0" stroke-width="2.2"/>
+<rect x="72" y="41" width="69" height="20" fill="#233e5b" stroke="#83bffd" stroke-width="1.7"/>
+<path d="M141 51L165 51" fill="none" stroke="#83bffd" stroke-width="2.1"/>
+<path d="M50 84L72 84" fill="none" stroke="#adbed0" stroke-width="2.2"/>
+<rect x="72" y="74" width="69" height="20" fill="#543628" stroke="#f6ae7f" stroke-width="1.7"/>
+<path d="M141 84L165 84" fill="none" stroke="#f6ae7f" stroke-width="2.1"/>
+<path d="M165 18L165 51" fill="none" stroke="#83bffd" stroke-width="2.1"/>
+<path d="M165 51L165 84" fill="none" stroke="#adbed0" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M158 61L172 75" fill="none" stroke="#f6ae7f" stroke-width="3"/>
+<path d="M158 75L172 61" fill="none" stroke="#f6ae7f" stroke-width="3"/>
+</g>
+</svg>

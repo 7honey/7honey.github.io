@@ -1,9 +1,9 @@
 /*样式一*/
 (function($){
 	$.fn.snow = function(options){
-	var $flake = $('<div id="snowbox" />').css({'position': 'absolute','z-index':'9999', 'top': '-50px'}).html('&#10052;'),
+	var $flake = $('<div class="snow-flake" />').css({'position': 'absolute','z-index':'9999', 'top': '-50px'}).html('&#10052;'),
 	documentHeight 	= $(document).height(),
-	documentWidth	= $(document).width(),
+	documentWidth	= window.innerWidth,
 	defaults = {
 		minSize		: 10,
 		maxSize		: 20,
@@ -11,7 +11,15 @@
 		flakeColor	: "#AFDAEF" /* 此处可以定义雪花颜色，若要白色可以改为#FFFFFF */
 	},
 	options	= $.extend({}, defaults, options);
-	var interval= setInterval( function(){
+	// Recalculate after phone rotation and discard flakes from the previous viewport.
+    window.addEventListener('resize', function () {
+        documentWidth = window.innerWidth;
+        documentHeight = $(document).height();
+        document.querySelectorAll('body > .snow-flake').forEach(function (flake) {
+            $(flake).stop().remove();
+        });
+    });
+    var interval= setInterval( function(){
 	var startPositionLeft = Math.random() * documentWidth - 100,
 	startOpacity = 0.5 + Math.random(),
 	sizeFlake = options.minSize + Math.random() * options.maxSize,

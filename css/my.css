@@ -1,1 +1,81 @@
-/* Here is your custom css styles. */
+/* Project entrances on the blog home and About pages. */
+.work-cover {background-color:#122030}
+.work-cover.bg-cover::after {animation:none;background:linear-gradient(180deg,rgba(7,16,29,.53),rgba(9,18,32,.32) 48%,rgba(6,15,27,.52))}
+.work-cover .cover-btns a.work-button {background:#f0f6fc;color:#152e48;border-color:#f0f6fc}
+.work-cover .cover-btns a.work-button:hover {background:#c9e4fb;border-color:#c9e4fb;box-shadow:none}
+.work-cover .cover-btns a {margin-inline:9px;padding-inline:25px}
+.work-cover .cover-social-link {max-width:100%}
+.new-work {padding-top:30px}
+.work-panel {
+    box-sizing:border-box;
+    position:relative;
+    z-index:2;
+    border-radius:10px;
+    padding:32px clamp(24px,3.5vw,54px) 26px;
+    background:#0f1620;
+    color:#d4deea;
+    box-shadow:0 8px 24px rgba(12,21,35,.13);
+    text-align:left;
+    overflow:hidden;
+}
+#aboutme .work-panel, .card-content .work-panel {margin:34px 0}
+.work-panel a {color:#9bcbf8;text-decoration:none;text-underline-offset:4px}
+.work-panel a:hover {color:white;text-decoration:underline}
+.work-panel a:focus-visible {outline:2px solid #97c8fc;outline-offset:3px}
+.work-heading,.work-extras,.work-heading nav,.work-stack {display:flex;align-items:center;flex-wrap:wrap;gap:10px 23px}
+.work-heading {justify-content:space-between}
+.work-heading h2 {color:#f2f6fb;line-height:1.35;font-size:1.85rem;font-weight:600;margin:0}
+.work-heading nav {width:auto;box-shadow:none;background:none;line-height:1.7;height:auto;font-size:15px}
+.work-panel>p {max-width:54em;margin:14px 0 0;line-height:1.8;font-size:15px;color:#c1cddd}
+.work-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;padding-top:20px}
+.work-item {display:flex;align-items:center;gap:15px;border-top:1px solid #324257;padding:23px 0}
+.work-item img {width:32%;max-width:115px;flex-shrink:0;height:auto}
+.work-item b {display:block;line-height:1.5;font-size:16px;font-weight:600;color:#e4ecf5}
+.work-item small {display:block;margin-top:6px;font-size:13px;line-height:1.6;color:#a6b6ca}
+.work-item:hover b {color:#9bcbf8}
+.work-panel .work-item:hover {text-decoration:none}
+.work-extras {border-top:1px solid #324257;padding-top:20px;font-size:14px}
+.work-extras span {color:#a6b6ca}
+.work-stack {padding:16px 0;border-top:1px solid #324257;gap:8px}
+.work-stack img {height:28px;width:auto}
+#contact {scroll-margin-top:9rem}
+@media(min-width:993px) and (max-width:1270px){
+    #headNav .nav-menu>li>a {padding-inline:9px}
+    #headNav .brand-logo .logo-span {font-size:1.4rem}
+}
+@media(max-width:1110px){
+    .work-item {gap:10px}
+    .work-grid {column-gap:20px}
+    .work-item img {width:27%}
+    .work-item b {font-size:15px}
+}
+@media(max-width:880px){
+    .work-grid {grid-template-columns:1fr}
+    .work-item {padding:15px 0;gap:18px}
+    .work-item img {width:96px}
+    .work-stack {justify-content:center}
+}
+@media(max-width:610px){
+    .work-cover .cover-btns {display:flex;justify-content:center;gap:12px;top:8vh}
+    .work-cover .cover-btns a {margin:4px 0;padding-inline:18px;font-size:14px}
+    .work-cover .cover-btns a[href^="https://github.com/"] {display:none}
+    .work-cover .description {font-size:1rem}
+    .work-cover .cover-social-link {bottom:12vh}
+    .new-work {padding-top:14px}
+    .work-panel {padding:21px 17px}
+    .work-heading h2 {font-size:21px}
+    .work-heading nav {font-size:13px;gap:12px}
+    .work-panel>p {font-size:14px}
+    .work-item img {width:72px}
+    .work-item {gap:13px}
+    .work-panel .work-extras {font-size:13px;gap:10px 14px}
+    .work-stack img {height:23px}
+    .card-content .work-panel {margin-inline:-8px}
+}
+
+.snow-flake {pointer-events:none;z-index:1!important}
+@media(prefers-reduced-motion:reduce){
+    body:has(.work-panel) :is(#canvas_sakura,.snow-flake) {display:none}
+}
+
+#canvas_sakura {width:100vw;height:100vh}

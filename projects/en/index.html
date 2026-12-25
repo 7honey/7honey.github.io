@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="I’m 7honey. I work on image generation, model privacy and optimization. Each of these nine projects includes a standalone Python example and tests. The figures use synthetic data.">
+  <title>Research &amp; engineering · 7honey</title>
+  <link rel="canonical" href="https://7honey.github.io/projects/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://7honey.github.io/projects/">
+  <link rel="alternate" hreflang="en" href="https://7honey.github.io/projects/en/">
+  <link rel="icon" href="../../favicon.png">
+  <link rel="stylesheet" href="../projects.css">
+  <script defer src="../projects.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#index">Skip to projects</a>
+<header>
+  <div class="wrap topbar">
+    <a class="signature" href="../../index.html">7honey <span>脉枫</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../about/index.html">About</a>
+      <a href="https://github.com/7honey" target="_blank" rel="noopener noreferrer">GitHub<span class="external" aria-hidden="true">↗</span></a>
+      <a class="language" hreflang="zh-CN" lang="zh-CN" href="../index.html">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="lead">
+    <div class="intro">
+      <h1>Research &amp; engineering</h1>
+      <p>I’m 7honey. I work on image generation, model privacy and optimization. Each of these nine projects includes a standalone Python example and tests. The figures use synthetic data.</p>
+      <div class="jump">
+        <a href="#index">Explore projects ↓</a>
+        <a href="#works">Public work ↓</a>
+      </div>
+    </div>
+    <figure class="experiment">
+      <figcaption><a href="#latent-flow-matching">Latent flow matching</a> <output for="step" id="time">t = 0.58</output></figcaption>
+      <svg id="plot" hidden viewBox="0 -14 460 216" role="img" aria-label="The same Gaussian starting points follow two conditional flows toward the upper left and lower right.">
+        <g class="axes"><path d="M17 94H443 M230 -6V194"/><path d="M154 91v6m152 0v-6M227 56h6m-6 76h6"/></g>
+        <g class="targets"><circle cx="154" cy="75" r="14"/><circle cx="306" cy="113" r="14"/></g>
+        <g id="dots"></g>
+      </svg>
+      <noscript><img src="../figures/latent-flow-matching-preview.svg" width="178" alt="Trajectories under two conditions"></noscript>
+      <div class="scrub" hidden>
+        <label for="step">Step</label>
+        <input type="range" id="step" min="0" max="24" value="14" step="1" aria-describedby="flow-note">
+        <output id="iteration" for="step">14 / 24</output>
+      </div>
+      <p id="flow-note" hidden>Drag the slider to follow the same points toward two different targets.</p>
+    </figure>
+  </section>
+  <section id="index" class="catalog">
+    <div class="section-head">
+      <h2>Project index <span id="count" aria-live="polite">09</span></h2>
+      <div class="filters" role="group" aria-label="Filter projects" hidden>
+        <button type="button" data-group="all" aria-pressed="true">All</button>
+<button type="button" data-group="ml" aria-pressed="false">Generative &amp; multimodal</button>
+<button type="button" data-group="safety" aria-pressed="false">Safety &amp; privacy</button>
+<button type="button" data-group="systems" aria-pressed="false">Engineering</button>
+      </div>
+    </div>
+    <article class="entry" id="agent-tool-audit" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/agent-tool-audit-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Agent tool safety</strong><span class="synopsis">I replay intent, approval and call records to locate a changed destination or a revoked approval.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Why flag an archive request with a valid approval?</h3>
+          <p>I join the intent, approval and proposed arguments by request ID, then compare the action, resource and destination. Keeping all discrepancies makes it possible to distinguish an argument change from an independent change in approval state.</p>
+          <figure>
+            <a href="../figures/agent-tool-audit-results.svg" class="zoom" data-title="Agent tool safety" aria-label="Enlarge figure · Agent tool safety"><img src="../figures/agent-tool-audit-results.svg" alt="a compares scope and approval across three synthetic traces. b replays trace 2 after restoring its destination and then adding an unexpected argument." loading="lazy"></a>
+            <figcaption>a compares scope and approval across three synthetic traces. b replays trace 2 after restoring its destination and then adding an unexpected argument.</figcaption>
+          </figure>
+          <p>The second record keeps the same request ID and resource but changes the destination. Restoring that field clears the review. Introducing an undeclared argument then triggers a separate finding.</p>
+          <p class="scope"><b>Scope</b>　This comparison checks consistency between saved records. Live execution still requires a current authorization decision.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/agent-tool-audit/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/agent-tool-audit#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/agent-tool-audit" aria-label="Agent tool safety · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="multimodal-sentiment" data-topic="ml">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/multimodal-sentiment-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Multimodal sentiment analysis</strong><span class="synopsis">I align words, speech and visual cues, then combine segment occlusion with Shapley values to explain a prediction.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Why can muting a word raise a sentiment score?</h3>
+          <p>I align all three modalities to the word sequence and remove individual cues or continuous spans. Occlusion measures the effect of a particular gap. Averaging marginal contributions over all six orders of the modalities gives exact Shapley values for the fusion rule.</p>
+          <figure>
+            <a href="../figures/multimodal-sentiment-results.svg" class="zoom" data-title="Multimodal sentiment analysis" aria-label="Enlarge figure · Multimodal sentiment analysis"><img src="../figures/multimodal-sentiment-results.svg" alt="a shows scores relative to the unmasked baseline (dashed line). b shows speech Shapley values for the same rows. The square denotes a negative value. All cues are synthetic." loading="lazy"></a>
+            <figcaption>a shows scores relative to the unmasked baseline (dashed line). b shows speech Shapley values for the same rows. The square denotes a negative value. All cues are synthetic.</figcaption>
+          </figure>
+          <p>In the synthetic phrase “I really like this”, the speech cue for “really” exceeds the mean of the other two cues. The cue for “like” is negative. Masking the two words separately moves the score in opposite directions.</p>
+          <p class="scope"><b>Scope</b>　The example starts with aligned numeric cues. Real recordings also require checks on timing, quality and feature scales.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/multimodal-sentiment/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/multimodal-sentiment#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/multimodal-sentiment" aria-label="Multimodal sentiment analysis · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="visual-redaction-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/visual-redaction-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Visual redaction</strong><span class="synopsis">I compare solid masking and pixelation, holding the crop fixed while measuring how page margins affect PSNR.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>What happens to a redaction score when the margin grows?</h3>
+          <p>I separate typography, context and the treated region when studying redaction. This example uses a non-text grayscale pattern. The crop and its source pixels are fixed while the canvas changes around a solid mask or a block average.</p>
+          <figure>
+            <a href="../figures/visual-redaction-eval-results.svg" class="zoom" data-title="Visual redaction" aria-label="Enlarge figure · Visual redaction"><img src="../figures/visual-redaction-eval-results.svg" alt="a shows PSNR for pixelation (solid) and masking (dashed) as a synthetic canvas grows. b compares intensity ranges within the same 8 × 6 crop." loading="lazy"></a>
+            <figcaption>a shows PSNR for pixelation (solid) and masking (dashed) as a synthetic canvas grows. b compares intensity ranges within the same 8 × 6 crop.</figcaption>
+          </figure>
+          <p>Quadrupling the canvas width and height spreads the same squared error over sixteen times as many pixels. Whole-image PSNR increases by about 12 dB even though the treated pixels are identical.</p>
+          <p class="scope"><b>Scope</b>　The local intensity range measures contrast. Readability needs a separate task-specific evaluation.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/visual-redaction-eval/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/visual-redaction-eval#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/visual-redaction-eval" aria-label="Visual redaction · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="latent-flow-matching" data-topic="ml">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/latent-flow-matching-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Latent flow matching</strong><span class="synopsis">I fit a conditional velocity field and compare sample location, spread and coverage across step counts and seeds.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Can full quadrant coverage hide a narrow sample distribution?</h3>
+          <p>I use two Gaussian targets to study conditional flow matching in two dimensions. For each class and time step, I regress velocity on interpolated positions, then integrate a fresh set of initial points with Euler steps.</p>
+          <figure>
+            <a href="../figures/latent-flow-matching-results.svg" class="zoom" data-title="Latent flow matching" aria-label="Enlarge figure · Latent flow matching"><img src="../figures/latent-flow-matching-results.svg" alt="a–c compare 128 synthetic left-class samples at seed 7. Coordinates are relative to the target center. Each radius r is the mean distance from the sample centroid." loading="lazy"></a>
+            <figcaption>a–c compare 128 synthetic left-class samples at seed 7. Coordinates are relative to the target center. Each radius r is the mean distance from the sample centroid.</figcaption>
+          </figure>
+          <p>All three clouds occupy four quadrants with the same sampling seed. Their orange rings differ in radius. The axes meet at the known target center, whereas each ring is centered at the observed sample centroid. This separates location from spread.</p>
+          <p class="scope"><b>Scope</b>　Each time grid uses a refitted field. The comparison describes two-dimensional sampling geometry. Image quality requires its own evaluation.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/latent-flow-matching/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/latent-flow-matching#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/latent-flow-matching" aria-label="Latent flow matching · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="privacy-defense-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/privacy-defense-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Privacy defense evaluation</strong><span class="synopsis">I pair task and match outcomes before and after a defense to find changes that cancel in the aggregate.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Do equal match rates describe the same cases?</h3>
+          <p>I count task correctness once per case and matching outcomes separately per evaluator. Requiring every method to cover the same cases keeps the denominators comparable.</p>
+          <figure>
+            <a href="../figures/privacy-defense-eval-results.svg" class="zoom" data-title="Privacy defense evaluation" aria-label="Enlarge figure · Privacy defense evaluation"><img src="../figures/privacy-defense-eval-results.svg" alt="a shows rates before (open) and after (filled). b counts losses to the left of zero and gains to the right. All rows use the same four synthetic cases." loading="lazy"></a>
+            <figcaption>a shows rates before (open) and after (filled). b counts losses to the left of zero and gains to the right. All rows use the same four synthetic cases.</figcaption>
+          </figure>
+          <p>Method B loses one match and gains another, so its rate stays constant. Method A loses two matches. The number of cases switching state is identical, but the net change differs.</p>
+          <p class="scope"><b>Scope</b>　The example summarizes saved binary outcomes. Match rates describe specific evaluators and provide no formal privacy guarantee.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/privacy-defense-eval/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/privacy-defense-eval#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/privacy-defense-eval" aria-label="Privacy defense evaluation · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="tube-cutting-optimizer" data-topic="systems">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/tube-cutting-optimizer-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Tube cutting optimization</strong><span class="synopsis">I use dynamic programming and CP-SAT to minimize new bars, maximize shared-cut savings and reduce changeovers in that order.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Which offcut determines whether a fourth bar is needed?</h3>
+          <p>I enumerate feasible single-bar orders and select a combination that covers each piece exactly once. A bitmask tracks remaining demand in the dynamic program. CP-SAT selects patterns with Boolean variables and fixes each optimum before optimizing the next objective.</p>
+          <figure>
+            <a href="../figures/tube-cutting-optimizer-results.svg" class="zoom" data-title="Tube cutting optimization" aria-label="Enlarge figure · Tube cutting optimization"><img src="../figures/tube-cutting-optimizer-results.svg" alt="a sweeps all integer thresholds from 0 to 100 for the same six synthetic pieces. b shows why a 40-unit tail qualifies at 40 and falls short at 41." loading="lazy"></a>
+            <figcaption>a sweeps all integer thresholds from 0 to 100 for the same six synthetic pieces. b shows why a 40-unit tail qualifies at 40 and falls short at 41.</figcaption>
+          </figure>
+          <p>The second bar has 40 units left at the end of the first batch. A threshold of 40 permits reuse. Raising it to 41 requires another bar. Eligibility is determined at the batch boundary, before the next cut.</p>
+          <p class="scope"><b>Scope</b>　Both solvers share a pattern generator. The synthetic order assumes a fixed overlap. End geometry, kerf and machining tolerances would need additional constraints.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/tube-cutting-optimizer/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/tube-cutting-optimizer#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/tube-cutting-optimizer" aria-label="Tube cutting optimization · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="audio-inference-checks" data-topic="systems">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/audio-inference-checks-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Audio inference checks</strong><span class="synopsis">I use signed impulses to check PCM conversion and compare a convolution across Python, PyTorch CPU and CUDA.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Which audio checks can run before loading a model?</h3>
+          <p>I check I/O, tensor conversion and device arithmetic separately. An in-memory mono WAV provides a known sample rate, frame count and signed values. A fixed three-tap filter provides a common reference for each backend.</p>
+          <figure>
+            <a href="../figures/audio-inference-checks-results.svg" class="zoom" data-title="Audio inference checks" aria-label="Enlarge figure · Audio inference checks"><img src="../figures/audio-inference-checks-results.svg" alt="a shows synthetic PCM after normalization. b shows the valid convolution on the same amplitude scale. Output 0 uses input samples 0–2." loading="lazy"></a>
+            <figcaption>a shows synthetic PCM after normalization. b shows the valid convolution on the same amplitude scale. Output 0 uses input samples 0–2.</figcaption>
+          </figure>
+          <p>Eight input samples produce six outputs without padding. Moving the result by one sample preserves its length but produces a measurable discrepancy.</p>
+          <p class="scope"><b>Scope</b>　The probe covers basic I/O and device arithmetic. Memory use, throughput and codec compatibility require full-pipeline tests.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/audio-inference-checks/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/audio-inference-checks#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/audio-inference-checks" aria-label="Audio inference checks · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="model-inversion-eval" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/model-inversion-eval-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Model inversion evaluation</strong><span class="synopsis">I validate preprocessing tags, evaluator IDs and sample alignment before recomputing micro and macro Top-k accuracy.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Why can one set of predictions yield two Top-1 scores?</h3>
+          <p>I check that the manifest and saved predictions declare the same preprocessing and evaluator. Joining by sample ID recovers each target rank even when the rows are shuffled. Complete rankings are validated before aggregation.</p>
+          <figure>
+            <a href="../figures/model-inversion-eval-results.svg" class="zoom" data-title="Model inversion evaluation" aria-label="Enlarge figure · Model inversion evaluation"><img src="../figures/model-inversion-eval-results.svg" alt="a compares class weights for four synthetic samples. b plots micro (circles) and macro (squares) accuracy. Both reach 100% at k = 3." loading="lazy"></a>
+            <figcaption>a compares class weights for four synthetic samples. b plots micro (circles) and macro (squares) accuracy. Both reach 100% at k = 3.</figcaption>
+          </figure>
+          <p>Both first-place hits come from one class in this four-row example. That class receives half the total weight in the micro average and one third in the macro average.</p>
+          <p class="scope"><b>Scope</b>　Protocol tags check declarations. Confirming the historical execution would require run records. This example evaluates synthetic rankings only.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/model-inversion-eval/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/model-inversion-eval#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/model-inversion-eval" aria-label="Model inversion evaluation · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="entry" id="distillation-resistance" data-topic="safety">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/distillation-resistance-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>Distillation resistance</strong><span class="synopsis">I ablate one teacher channel at a time and compare teacher utility, student accuracy and soft-label fidelity.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>Do equally attributed channels affect the student equally?</h3>
+          <p>I isolate channel attribution and editing in a binary task. The teacher combines two linear terms and an interaction. After removing one channel, I train a fresh student from zero on the same points using the resulting soft labels.</p>
+          <figure>
+            <a href="../figures/distillation-resistance-results.svg" class="zoom" data-title="Distillation resistance" aria-label="Enlarge figure · Distillation resistance"><img src="../figures/distillation-resistance-results.svg" alt="a–c compare attribution, accuracy and student probability error on 36 synthetic test points. The dashed line in c marks the unedited baseline." loading="lazy"></a>
+            <figcaption>a–c compare attribution, accuracy and student probability error on 36 synthetic test points. The dashed line in c marks the unedited baseline.</figcaption>
+          </figure>
+          <p>Removing the second linear term and removing the interaction produce the same mean absolute logit change but different student accuracies. All probability errors use the original teacher as their reference.</p>
+          <p class="scope"><b>Scope</b>　The synthetic task demonstrates experimental controls and metric interpretation. Its results do not establish resistance in a language model.</p>
+          <div class="sources"><a href="https://github.com/7honey/7honey/blob/main/projects/distillation-resistance/README.en.md" target="_blank" rel="noopener noreferrer">Method diagram<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/distillation-resistance#experiment" target="_blank" rel="noopener noreferrer">Run the experiment<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/distillation-resistance" aria-label="Distillation resistance · GitHub" target="_blank" rel="noopener noreferrer">Code<span class="external" aria-hidden="true">↗</span></a>
+    </article>
+  </section>
+  <section id="works">
+    <h2>Public work</h2>
+    <div class="works-grid">
+      <article id="diffusion">
+        <h3>Butterflies from noise</h3>
+        <p>Following the Hugging Face diffusion course, I trained two unconditional models on butterfly photos. The U-Net learns to predict added noise, then uses that prediction to turn noise into wing patterns.</p>
+        <div class="sources"><a href="https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb" target="_blank" rel="noopener noreferrer">Notebook<span class="external" aria-hidden="true">↗</span></a> <a href="https://huggingface.co/ffiyy/sd-class-butterflies-32" target="_blank" rel="noopener noreferrer">32 × 32 weights<span class="external" aria-hidden="true">↗</span></a> <a href="https://huggingface.co/ffiyy/sd-class-butterflies-64" target="_blank" rel="noopener noreferrer">64 × 64 weights<span class="external" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="canvas">
+        <h3>A 3D tree on a 2D canvas</h3>
+        <p>The canopy contains 3,500 particles. Each frame, I project their 3D positions onto a canvas and draw them from back to front. Move the mouse horizontally to see how branches occlude one another.</p>
+        <div class="sources"><a href="../../Christmas_tree/Christmas_tree.html?view=project&amp;lang=en">Open the demo →</a> <a href="https://github.com/7honey/7honey.github.io/blob/main/Christmas_tree/Christmas_tree.html" target="_blank" rel="noopener noreferrer">View source<span class="external" aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+  </section>
+  <div class="tools" aria-label="Tools">
+        <img alt="Python" height="29" src="../figures/python.svg">
+        <img alt="PyTorch" height="29" src="../figures/pytorch.svg">
+        <img alt="Hugging Face" height="29" src="../figures/huggingface.svg">
+        <img alt="NumPy" height="29" src="../figures/numpy.svg">
+        <img alt="Jupyter" height="29" src="../figures/jupyter.svg">
+        <img alt="JavaScript" height="29" src="../figures/javascript.svg">
+  </div>
+</main>
+<footer><div class="wrap"><a href="../../index.html">← Back to the blog</a><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="image-title">
+  <div><span id="image-title"></span><button type="button" id="close">Close ×</button></div>
+  <div class="wide"><img alt="" id="large"></div>
+</dialog>
+</body>
+</html>

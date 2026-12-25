@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="head desc">
+<title id="head">模型反演基线复现</title>
+<desc id="desc">Schematic based on the synthetic example in model-inversion-eval.</desc>
+<rect width="196" height="102" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+<path d="M18 15 C45 15 73 39 100 39" fill="none" stroke="#83bffd" stroke-width="2.5" opacity="1"/>
+<circle cx="18.00" cy="15.00" r="4.5" fill="#83bffd" opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="100.00" cy="39.00" r="4.5" fill="#83bffd" opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="118" y="31" width="19" height="16" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="31" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<rect x="164" y="31" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<path d="M18 39 C45 39 73 87 100 87" fill="none" stroke="#6dcab8" stroke-width="2.5" opacity="1"/>
+<circle cx="18.00" cy="39.00" r="4.5" fill="#6dcab8" opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="100.00" cy="87.00" r="4.5" fill="#6dcab8" opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="118" y="79" width="19" height="16" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="79" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<rect x="164" y="79" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<path d="M18 63 C45 63 73 15 100 15" fill="none" stroke="#f6ae7f" stroke-width="2.5" opacity="1"/>
+<circle cx="18.00" cy="63.00" r="4.5" fill="#f6ae7f" opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="100.00" cy="15.00" r="4.5" fill="#f6ae7f" opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="118" y="7" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="7" width="19" height="16" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+<rect x="164" y="7" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<path d="M18 87 C45 87 73 63 100 63" fill="none" stroke="#c7adec" stroke-width="2.5" opacity="1"/>
+<circle cx="18.00" cy="87.00" r="4.5" fill="#c7adec" opacity="1" stroke="none" stroke-width="1.5"/>
+<circle cx="100.00" cy="63.00" r="4.5" fill="#c7adec" opacity="1" stroke="none" stroke-width="1.5"/>
+<rect x="118" y="55" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<rect x="141" y="55" width="19" height="16" fill="#2b3a4b" stroke="none" stroke-width="1.6"/>
+<rect x="164" y="55" width="19" height="16" fill="#83bffd" stroke="none" stroke-width="1.6"/>
+</g>
+</svg>

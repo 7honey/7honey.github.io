@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="head desc">
+<title id="head">模型隐私防御评估</title>
+<desc id="desc">Schematic based on the synthetic example in privacy-defense-eval.</desc>
+<rect width="196" height="102" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+<path d="M17 10C90 10 106 10 179 10v16C106 26 90 26 17 26Z" fill="#83bffd" stroke="none" stroke-width="0" opacity="0.81"/>
+<rect x="13" y="10" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<rect x="178" y="10" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<path d="M17 32C90 32 106 54 179 54v16C106 70 90 48 17 48Z" fill="#f6ae7f" stroke="none" stroke-width="0" opacity="0.81"/>
+<rect x="13" y="32" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<rect x="178" y="32" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<path d="M17 54C90 54 106 32 179 32v16C106 48 90 70 17 70Z" fill="#6dcab8" stroke="none" stroke-width="0" opacity="0.81"/>
+<rect x="13" y="54" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<rect x="178" y="54" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<path d="M17 76C90 76 106 76 179 76v16C106 92 90 92 17 92Z" fill="#697f94" stroke="none" stroke-width="0" opacity="0.81"/>
+<rect x="13" y="76" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+<rect x="178" y="76" width="5" height="16" fill="#e5edf6" stroke="none" stroke-width="1.6"/>
+</g>
+</svg>
