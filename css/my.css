@@ -34,6 +34,11 @@
 .work-item small {display:block;margin-top:6px;font-size:13px;line-height:1.6;color:#a6b6ca}
 .work-item:hover b {color:#9bcbf8}
 .work-panel .work-item:hover {text-decoration:none}
+.work-app {display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid #324257;margin-top:20px}
+.work-app .work-item {border-top:0;flex:1;min-width:0}
+.work-app .work-item img {width:104px}
+.work-links {display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px}
+.work-app + .work-grid {padding-top:0}
 .work-extras {border-top:1px solid #324257;padding-top:20px;font-size:14px}
 .work-extras span {color:#a6b6ca}
 .work-stack {padding:16px 0;border-top:1px solid #324257;gap:8px}
@@ -53,6 +58,9 @@
     .work-grid {grid-template-columns:1fr}
     .work-item {padding:15px 0;gap:18px}
     .work-item img {width:96px}
+    .work-app {display:block}
+    .work-app .work-item img {width:96px}
+    .work-links {margin:0 0 16px 114px}
     .work-stack {justify-content:center}
 }
 @media(max-width:610px){
@@ -67,6 +75,8 @@
     .work-heading nav {font-size:13px;gap:12px}
     .work-panel>p {font-size:14px}
     .work-item img {width:72px}
+    .work-app .work-item img {width:72px}
+    .work-links {margin-left:85px;font-size:13px;gap:6px 14px}
     .work-item {gap:13px}
     .work-panel .work-extras {font-size:13px;gap:10px 14px}
     .work-stack img {height:23px}

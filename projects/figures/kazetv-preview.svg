@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="102" viewBox="0 0 196 102" role="img" aria-labelledby="title desc">
+  <title id="title">KazeTV</title>
+  <desc id="desc">A computer and a phone share the same playback position.</desc>
+  <rect width="196" height="102" fill="#0f1620"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#adbed0" stroke-width="2.4">
+      <rect x="7" y="17" width="96" height="60" rx="5"/>
+      <path d="M55 77v11m-18 0h36"/>
+      <rect x="147" y="10" width="42" height="82" rx="7"/>
+      <path d="M163 17h10m-11 68h12"/>
+    </g>
+    <g stroke="#83bffd" stroke-width="2.6">
+      <path d="M113 40h23l-7-7m7 26h-23l7 7"/>
+      <path d="M17 65h76m61 9h28" opacity=".45"/>
+    </g>
+    <g fill="#83bffd">
+      <path d="M47 30l19 12-19 12zM162 36l14 9-14 9z"/>
+    </g>
+    <path d="M17 65h23.3M154 74h8.6" stroke="#f6ae7f" stroke-width="3.4"/>
+    <g fill="#f6ae7f">
+      <circle cx="40.3" cy="65" r="4.5"/>
+      <circle cx="162.6" cy="74" r="3.7"/>
+    </g>
+  </g>
+</svg>

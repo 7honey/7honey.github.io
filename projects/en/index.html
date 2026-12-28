@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="I’m 7honey. I work on image generation, model privacy and optimization. Each of these nine projects includes a standalone Python example and tests. The figures use synthetic data.">
+  <meta name="description" content="Download KazeTV, my cross-platform media player, and explore nine research and engineering projects on image generation, model privacy and optimization with runnable Python examples and tests.">
   <title>Research &amp; engineering · 7honey</title>
   <link rel="canonical" href="https://7honey.github.io/projects/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://7honey.github.io/projects/">
@@ -30,7 +30,7 @@
   <section class="lead">
     <div class="intro">
       <h1>Research &amp; engineering</h1>
-      <p>I’m 7honey. I work on image generation, model privacy and optimization. Each of these nine projects includes a standalone Python example and tests. The figures use synthetic data.</p>
+      <p>I’m 7honey. I built KazeTV to keep my watchlist in sync across devices. My nine research and engineering projects cover image generation, model privacy and optimization. Each includes Python examples, tests and figures based on synthetic data.</p>
       <div class="jump">
         <a href="#index">Explore projects ↓</a>
         <a href="#works">Public work ↓</a>
@@ -54,14 +54,36 @@
   </section>
   <section id="index" class="catalog">
     <div class="section-head">
-      <h2>Project index <span id="count" aria-live="polite">09</span></h2>
+      <h2>Project index <span id="count" aria-live="polite">10</span></h2>
       <div class="filters" role="group" aria-label="Filter projects" hidden>
         <button type="button" data-group="all" aria-pressed="true">All</button>
+<button type="button" data-group="apps" aria-pressed="false">Apps</button>
 <button type="button" data-group="ml" aria-pressed="false">Generative &amp; multimodal</button>
 <button type="button" data-group="safety" aria-pressed="false">Safety &amp; privacy</button>
 <button type="button" data-group="systems" aria-pressed="false">Engineering</button>
       </div>
     </div>
+    <article class="entry" id="kazetv" data-topic="apps">
+      <details>
+        <summary>
+          <img class="preview" src="../figures/kazetv-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>KazeTV · Cross-platform media player</strong><span class="synopsis">Search multiple sources for TV series, anime and short dramas. Keep one watchlist, sync playback across devices and save episodes for offline viewing.</span></span>
+          <span class="more" aria-hidden="true"></span>
+        </summary>
+        <div class="note">
+          <h3>After a replay on my phone, where should my computer resume?</h3>
+          <p>I store the time of the last update alongside each playback position. When KazeTV syncs two devices, it matches entries by profile and title and keeps the most recent update. That preserves the spot where I paused, even if I went back to rewatch a scene.</p>
+          <figure>
+            <a href="../figures/kazetv-results.svg" class="zoom" data-title="KazeTV · Playback sync" aria-label="Enlarge figure · Playback sync"><img src="../figures/kazetv-results.svg" alt="The computer recorded 28:40 yesterday. The phone recorded 12:15 today. Both devices keep the phone’s position after syncing." loading="lazy"></a>
+            <figcaption>In this example, I reached 28:40 on my computer yesterday. Today I replayed the episode on my phone and stopped at 12:15. Both devices now resume at 12:15.</figcaption>
+          </figure>
+          <p>Connect a Windows PC and Android phone to the same Wi-Fi network. On the phone, open device sync (<span lang="zh-CN">多端同步</span>), enter the local address shown on the PC and tap sync now (<span lang="zh-CN">立即双向同步</span>). On separate networks, both devices can sync through the same WebDAV server.</p>
+          <p class="scope"><b>Installation</b>　The release includes builds for Windows, Android, iOS and Linux, plus a standalone Linux server. The Windows executables are unsigned. Sign the iOS IPA before installing it.</p>
+          <div class="sources"><a href="https://github.com/7honey/KazeTV/releases/latest" target="_blank" rel="noopener noreferrer">Platform downloads<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/KazeTV" target="_blank" rel="noopener noreferrer">Source code<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/KazeTV/blob/main/src/shared/syncMerge.ts" target="_blank" rel="noopener noreferrer">Sync logic<span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <a class="code" href="https://github.com/7honey/KazeTV/releases/latest" aria-label="Download KazeTV" target="_blank" rel="noopener noreferrer">Download<span class="external" aria-hidden="true">↗</span></a>
+    </article>
     <article class="entry" id="agent-tool-audit" data-topic="safety">
       <details>
         <summary>
