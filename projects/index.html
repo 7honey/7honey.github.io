@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="脉枫的开源应用与研究项目。下载跨设备追剧应用 KazeTV 风影，或浏览图像生成、模型隐私与工程优化等九个项目的图解、Python 示例和测试。">
+  <meta name="description" content="脉枫的开源应用与研究项目。下载跨设备追剧应用 MintBox 薄荷剧场，或浏览图像生成、模型隐私与工程优化等九个项目的图解、Python 示例和测试。">
   <title>研究与工程 · 脉枫</title>
   <link rel="canonical" href="https://7honey.github.io/projects/">
   <link rel="alternate" hreflang="zh-CN" href="https://7honey.github.io/projects/">
@@ -30,7 +30,7 @@
   <section class="lead">
     <div class="intro">
       <h1>研究与工程</h1>
-      <p>我是脉枫。我用 PyTorch 研究图像生成与模型隐私，也做了跨设备追剧应用 KazeTV。下面的九个研究与工程项目都附有 Python 示例、测试和基于合成数据的图表。</p>
+      <p>我是脉枫。我用 PyTorch 研究图像生成与模型隐私，也做了跨设备追剧应用 MintBox。下面的九个研究与工程项目都附有 Python 示例、测试和基于合成数据的图表。</p>
       <div class="jump">
         <a href="#index">浏览项目 ↓</a>
         <a href="#works">公开作品 ↓</a>
@@ -63,26 +63,26 @@
 <button type="button" data-group="systems" aria-pressed="false">工程与优化</button>
       </div>
     </div>
-    <article class="entry" id="kazetv" data-topic="apps">
+    <article class="entry" id="mintbox" data-topic="apps">
       <details>
         <summary>
-          <img class="preview" src="./figures/kazetv-preview.svg" alt="" width="196" height="102">
-          <span class="subject"><strong>KazeTV 风影 · 多端追剧应用</strong><span class="synopsis">跨片源搜索剧集、番剧和短剧，收藏到同一份片单。换设备时同步观看进度，出门前还可以按集缓存。</span></span>
+          <img class="preview" src="./figures/mintbox-preview.svg" alt="" width="196" height="102">
+          <span class="subject"><strong>MintBox 薄荷剧场 · 多端追剧应用</strong><span class="synopsis">跨片源搜索剧集、番剧和短剧，收藏到同一份片单。换设备时同步观看进度，出门前还可以按集缓存。</span></span>
           <span class="more" aria-hidden="true"></span>
         </summary>
         <div class="note">
           <h3>在手机上重看了一段，电脑该从哪里接着播？</h3>
-          <p>KazeTV 同时记录播放位置和更新时间。同步时，我按用户档案和片名匹配两端的观看记录，保留最近更新的那一条。这样即使回看了前面的剧情，换设备后也能找到上次暂停的位置。</p>
+          <p>MintBox 同时记录播放位置和更新时间。同步时，我按用户档案和片名匹配两端的观看记录，保留最近更新的那一条。这样即使回看了前面的剧情，换设备后也能找到上次暂停的位置。</p>
           <figure>
-            <a href="./figures/kazetv-results.svg" class="zoom" data-title="KazeTV 风影 · 观看进度同步" aria-label="放大图表 · 观看进度同步"><img src="./figures/kazetv-results.svg" alt="同一集的两条示例记录，电脑停在 28 分 40 秒，手机后来停在 12 分 15 秒。同步后两端都保留手机的记录。" loading="lazy"></a>
+            <a href="./figures/mintbox-results.svg" class="zoom" data-title="MintBox 薄荷剧场 · 观看进度同步" aria-label="放大图表 · 观看进度同步"><img src="./figures/mintbox-results.svg" alt="同一集的两条示例记录，电脑停在 28 分 40 秒，手机后来停在 12 分 15 秒。同步后两端都保留手机的记录。" loading="lazy"></a>
             <figcaption>示例中，昨天用电脑看到 28:40，今天在手机上重看至 12:15。双向同步后，两台设备都保留了今天的 12:15。</figcaption>
           </figure>
           <p>把 Windows 电脑和 Android 手机连到同一个 Wi-Fi，在手机的「多端同步」里填入电脑显示的局域网地址，点「立即双向同步」。在不同网络下，也可以让两端通过同一个 WebDAV 服务同步。</p>
-          <p class="scope"><b>下载安装</b>　发行页提供 Windows、Android、iOS 和 Linux 版本，以及独立的 Linux 服务端。Windows EXE 未做代码签名，iOS 的 IPA 需要自行签名后安装。</p>
-          <div class="sources"><a href="https://github.com/7honey/KazeTV/releases/latest" target="_blank" rel="noopener noreferrer">各平台安装包<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/KazeTV" target="_blank" rel="noopener noreferrer">项目源码<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/KazeTV/blob/main/src/shared/syncMerge.ts" target="_blank" rel="noopener noreferrer">进度合并逻辑<span class="external" aria-hidden="true">↗</span></a></div>
+          <p class="scope"><b>下载安装</b>　在发行页按平台选择文件。Windows EXE 未做代码签名，iOS 的 IPA 需要自行签名后安装。</p>
+          <div class="sources"><a href="https://github.com/7honey/MintBox/releases/latest" target="_blank" rel="noopener noreferrer">各平台安装包<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/MintBox" target="_blank" rel="noopener noreferrer">项目源码<span class="external" aria-hidden="true">↗</span></a> <a href="https://github.com/7honey/MintBox/blob/main/src/shared/syncMerge.ts" target="_blank" rel="noopener noreferrer">进度合并逻辑<span class="external" aria-hidden="true">↗</span></a></div>
         </div>
       </details>
-      <a class="code" href="https://github.com/7honey/KazeTV/releases/latest" aria-label="下载 KazeTV 风影安装包" target="_blank" rel="noopener noreferrer">下载<span class="external" aria-hidden="true">↗</span></a>
+      <a class="code" href="https://github.com/7honey/MintBox/releases/latest" aria-label="下载 MintBox 薄荷剧场安装包" target="_blank" rel="noopener noreferrer">下载<span class="external" aria-hidden="true">↗</span></a>
     </article>
     <article class="entry" id="agent-tool-audit" data-topic="safety">
       <details>

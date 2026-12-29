@@ -36,8 +36,9 @@
   one('.filters').hidden = false;
 
   function openAnchor() {
-    const entry = entries.find(e => '#' + e.id === location.hash);
-    language.href = langURL + location.hash;
+    const hash = location.hash === '#kazetv' ? '#mintbox' : location.hash;
+    const entry = entries.find(e => '#' + e.id === hash);
+    rememberAnchor(hash);
     if (!entry) return;
     if (entry.hidden) applyFilter('all');
     entry.querySelector('details').open = true;
